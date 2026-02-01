@@ -1,0 +1,16 @@
+function analyzeResume() {
+    let file = document.getElementById("resume").files[0];
+
+    if (!file) {
+        alert("Please upload a resume first");
+        return;
+    }
+
+    // Fake result (frontend only)
+    document.getElementById("result").innerHTML = `
+        <h3>Result</h3>
+        <p><b>Skills:</b> Python, AI, MongoDB</p>
+        <p><b>Score:</b> 75%</p>
+        <p><b>Suggestion:</b> Add SQL & Projects</p>
+    `;
+}

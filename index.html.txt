@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Resume Analysis System</h2>
+
+    <input type="file" id="resume"><br><br>
+
+    <button onclick="analyzeResume()">Analyze Resume</button>
+
+    <div id="result" class="result">
+        <!-- Result yahan dikhega -->
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
